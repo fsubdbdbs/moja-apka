@@ -1,0 +1,497 @@
+{
+  "common": {
+    "continue": "Continue",
+    "back": "Back",
+    "cancel": "Cancel",
+    "save": "Save",
+    "done": "Done",
+    "skip": "Skip",
+    "delete": "Delete",
+    "notConfigured": "Backend not configured yet"
+  },
+  "auth": {
+    "welcomeTitle": "Tan smarter,\nnot harder.",
+    "welcomeSubtitle": "Your personal sun scientist for safe, beautiful tanning.",
+    "getStarted": "Get started",
+    "signIn": "Sign in",
+    "signUp": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "continueWithApple": "Continue with Apple",
+    "continueWithGoogle": "Continue with Google",
+    "orEmail": "or continue with email",
+    "haveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "forgotPassword": "Forgot password?",
+    "signOut": "Sign out"
+  },
+  "onboarding": {
+    "skinTitle": "What's your skin type?",
+    "skinSubtitle": "We use the Fitzpatrick scale to personalize safe exposure times.",
+    "weightTitle": "Your weight",
+    "weightSubtitle": "Helps estimate hydration and vitamin D targets.",
+    "readyTitle": "You're all set ☀️",
+    "readySubtitle": "Let's build your safest, best tan yet."
+  },
+  "tabs": {
+    "home": "Home",
+    "logbook": "Logbook",
+    "calendar": "Calendar",
+    "profile": "Profile"
+  },
+  "dashboard": {
+    "greetingMorning": "Good morning",
+    "greetingAfternoon": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "startSession": "Start session",
+    "quickLinks": "Quick links"
+  },
+  "logbook": {
+    "title": "Logbook",
+    "empty": "No sessions yet. Your tanning history will appear here.",
+    "minutes": "{{count}} min",
+    "sed": "{{value}} SED"
+  },
+  "calendar": {
+    "title": "Calendar",
+    "exposureDays": "Exposure days"
+  },
+  "settings": {
+    "title": "Profile",
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "units": "Units & Localization",
+    "subscription": "Helios Plus",
+    "privacy": "Privacy & Data",
+    "support": "Support & Feedback",
+    "about": "About",
+    "haptics": "Haptic feedback",
+    "notifications": "Notifications",
+    "voice": "Voice prompts",
+    "timeFormat": "Time format",
+    "temperature": "Temperature",
+    "length": "Length",
+    "language": "Language"
+  },
+  "paywall": {
+    "title": "Helios Plus",
+    "subtitle": "Unlock the full sun-science toolkit.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "subscribe": "Start free trial",
+    "restore": "Restore purchases"
+  },
+  "privacy": {
+    "title": "Privacy & Data",
+    "export": "Export my data",
+    "exportDesc": "Download everything Helios stores about you.",
+    "deleteAccount": "Delete account",
+    "deleteDesc": "Permanently erase your account and all data.",
+    "deleteConfirm": "This cannot be undone. Delete your account and all data?"
+  },
+  "support": {
+    "title": "Support & Feedback",
+    "message": "Your message",
+    "send": "Send feedback",
+    "faq": "Frequently asked",
+    "sent": "Thanks! We got your message."
+  },
+  "session": {
+    "setupTitle": "New session",
+    "duration": "Duration",
+    "spf": "Sunscreen SPF",
+    "spfNone": "None",
+    "flips": "Flip reminders",
+    "noFlips": "No flips",
+    "sides2": "2 sides",
+    "sides4": "4 turns",
+    "customMin": "Custom minutes",
+    "wholeBody": "Whole body",
+    "suggested": "Suggested for your skin: {{min}} min",
+    "start": "Start tanning",
+    "join": "Join a friend (scan QR)",
+    "offlineReady": "Works offline",
+    "front": "Front",
+    "back": "Back",
+    "side": "Side {{n}}",
+    "remaining": "remaining",
+    "nextFlip": "Next flip in {{time}}",
+    "pause": "Pause",
+    "resume": "Resume",
+    "paused": "Paused",
+    "flipNow": "Flip now",
+    "washOff": "Wiped off SPF",
+    "reapply": "Reapply SPF",
+    "reapplyNeeded": "Reapply sunscreen",
+    "sounds": "Sounds",
+    "share": "Sync friends",
+    "beachOn": "Beach mode",
+    "beachOff": "Exit beach mode",
+    "voiceOn": "Voice on",
+    "voiceOff": "Voice off",
+    "end": "End session",
+    "endConfirm": "End this session and save it to your logbook?",
+    "saved": "Session saved to your logbook",
+    "protection": "Protection",
+    "protected": "Protected",
+    "unprotected": "Reapply",
+    "voiceFlip": "Time to flip over",
+    "voiceHalfway": "You are halfway there",
+    "voiceReapply": "Please reapply sunscreen",
+    "voiceComplete": "Session complete. Enjoy your tan!"
+  },
+  "soundscapes": {
+    "title": "Soundscapes & Breathwork",
+    "subtitle": "Relax while you tan.",
+    "off": "Off",
+    "ocean": "Ocean waves",
+    "lofi": "Lo-fi beach",
+    "forest": "Forest breeze",
+    "note": "Streams online. Add local files for full offline playback."
+  },
+  "groupSync": {
+    "title": "Group Tanning Sync",
+    "subtitle": "Everyone flips at the same moment.",
+    "showQR": "Show my QR code",
+    "scan": "Scan a friend's code",
+    "scanning": "Point at your friend's QR code",
+    "joined": "Synced! Your timer is aligned.",
+    "permission": "Camera access is needed to scan.",
+    "grant": "Allow camera"
+  },
+  "sun": {
+    "uvIndex": "UV Index",
+    "uvLabel": "UV",
+    "now": "Now",
+    "tapForecast": "Tap for the full-day curve & 7-day forecast",
+    "today": "Today's UV",
+    "forecast7": "7-day forecast",
+    "uvLow": "Low",
+    "uvModerate": "Moderate",
+    "uvHigh": "High",
+    "uvVeryHigh": "Very high",
+    "uvExtreme": "Extreme",
+    "environment": "Environment",
+    "envDirect": "Direct sun",
+    "envTree": "Under tree",
+    "envGlass": "Behind glass",
+    "envDirectShort": "Sun",
+    "envTreeShort": "Tree",
+    "envGlassShort": "Glass",
+    "noteDirect": "Full UV exposure. Time yourself and reapply SPF.",
+    "noteTree": "Dappled shade cuts roughly half the UV — but scattered rays still reach you.",
+    "noteGlass": "Glass blocks UVB (so no vitamin D and less burning) but lets UVA through — you still get skin aging and damage.",
+    "effectiveUV": "Effective UV",
+    "windTitle": "Deceptive sun warning",
+    "windDesc": "Strong UV ({{uv}}) but cool air and wind are masking the burn. You can fry without feeling hot — cover up or reapply SPF.",
+    "windLearn": "Why am I seeing this?",
+    "solarNoon": "Solar noon",
+    "peakUV": "Peak UV — sun at its highest",
+    "peakInfo": "Highest UV today: {{uv}}",
+    "peakUvRow": "Peak UV today",
+    "peakExplain": "Solar noon is when the sun sits highest and the UV index peaks — the strongest, and best vitamin-D, window of the day.",
+    "untilNoon": "in {{time}}",
+    "noonPassed": "Passed for today",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "uvWindow": "Best vitamin D window",
+    "bestDays": "Best beach days",
+    "bestDaysSub": "Your optimal sun this week",
+    "optimal": "Optimal",
+    "temp": "Temp",
+    "clouds": "Clouds",
+    "wind": "Wind",
+    "shadeTitle": "Shade Scanner",
+    "shadeSub": "Check if your umbrella really blocks UV",
+    "scan": "Scan shade",
+    "scanning": "Analysing fabric density…",
+    "shadeDensity": "Shade density",
+    "shadeSafe": "Good cover — most UV is blocked.",
+    "shadeUnsafe": "UV is penetrating this fabric. Add SPF.",
+    "rescan": "Scan again",
+    "alignTitle": "Sun Alignment",
+    "alignSub": "Zero body shadows — align your towel to the sun",
+    "aligned": "Perfectly aligned!",
+    "turnToSun": "Turn until the sun marker is at the top",
+    "sunBearing": "Sun bearing",
+    "perpendicular": "Lie perpendicular to this line",
+    "calibrate": "Wave your phone in a figure-8 to calibrate"
+  },
+  "health": {
+    "section": "Health & Skin",
+    "skinScan": "AI skin type scan",
+    "skinScanSub": "Scan your skin to personalise timers",
+    "meds": "Photosensitizers",
+    "medsSub": "Meds & cosmetics that make you burn faster",
+    "bodyMap": "Body map",
+    "bodyMapSub": "Track sun load per body part",
+    "moles": "Mole tracker",
+    "molesSub": "Archive & compare moles over time",
+
+    "scanTitle": "AI Skin Analysis",
+    "scanInstruction": "Find natural daylight and fill the frame with your inner forearm.",
+    "scanning": "Analysing melanin & tone…",
+    "scanResult": "Your skin type",
+    "scanAgain": "Scan again",
+    "useResult": "Use this result",
+    "grantCamera": "Allow camera",
+    "scanStart": "Start scan",
+    "scanDisclaimer": "An estimate to personalise your timers — not a medical assessment.",
+
+    "safeExposure": "Safe exposure",
+    "safeTime": "Safe time left",
+    "burnRisk": "Burn limit reached — cover up!",
+    "spfLayer": "SPF layer",
+    "freshSkinBtn": "I removed my shirt",
+    "freshSkin": "Fresh skin",
+    "freshSkinWarn": "Newly exposed skin burns faster than the rest of your body.",
+    "freshSafe": "Fresh skin safe time",
+
+    "vitaminD": "Vitamin D",
+    "vitaminDSub": "Estimated from this session",
+    "iu": "IU",
+    "exposed": "Body exposed",
+    "vitaminDNote": "A rough estimate from duration, UV, weight and exposed skin. Vitamin D synthesis plateaus — more time doesn't mean more D.",
+
+    "medsTitle": "Photosensitizers",
+    "medsWarn": "Active — your safe time is cut in half.",
+    "medsNote": "These make your skin far more vulnerable to UV. When any is on, Helios halves your safe exposure limit.",
+    "medRetinol": "Retinol / Retinoids",
+    "medAntibiotics": "Antibiotics",
+    "medAcids": "AHA / BHA acids",
+    "medNsaid": "Ibuprofen / NSAIDs",
+    "medStJohns": "St. John's Wort",
+
+    "bodyMapTitle": "Body Map",
+    "tapExpose": "Tap the parts you're exposing today",
+    "applySun": "Log today's sun on selected",
+    "sunLoad": "Sun load",
+    "legendLow": "Safe",
+    "legendHigh": "Over-exposed",
+    "partHead": "Head",
+    "partTorso": "Torso",
+    "partArms": "Arms",
+    "partLegs": "Legs",
+
+    "molesTitle": "Mole Tracker",
+    "addMole": "Add a mole",
+    "moleLabel": "Location",
+    "moleLabelPlaceholder": "e.g. Left arm",
+    "take": "Take photo",
+    "retake": "Retake",
+    "save": "Save",
+    "timeline": "Photo timeline",
+    "noMoles": "No moles yet. Add your first to start tracking.",
+    "addPhoto": "Add photo",
+    "photos": "{{count}} photos",
+    "moleDisclaimer": "Helios is not a diagnostic tool. If a mole changes in size, color, or shape, see a dermatologist.",
+
+    "afterSunTitle": "Time to lock in your tan! ☀️",
+    "afterSunBody": "Take a cool shower and apply Aloe Vera to soothe and set your tan.",
+
+    "voiceBurn": "You've reached your safe sun limit. Cover up now.",
+    "voiceFreshSkin": "Fresh skin exposed. It will burn faster.",
+    "voiceFreshBurn": "Your fresh skin has reached its limit."
+  },
+  "tools": {
+    "section": "Tools & extras"
+  },
+  "baseTan": {
+    "title": "Base Tan Builder",
+    "sub": "Build melanin safely before your trip",
+    "flightDate": "Flight date",
+    "pickDate": "Pick your flight date",
+    "generate": "Build my plan",
+    "plan": "Your pre-vacation plan",
+    "day": "Day {{n}}",
+    "min": "{{count}} min",
+    "noPlan": "Pick a future date to generate a gradual exposure plan.",
+    "today": "Today"
+  },
+  "hydration": {
+    "title": "Hydration",
+    "sub": "Stay ahead of the heat",
+    "target": "Daily target",
+    "drank": "Drank a glass",
+    "ofTarget": "{{ml}} / {{target}} ml"
+  },
+  "clothing": {
+    "title": "What to wear",
+    "sub": "Before you leave the room",
+    "sunglasses": "Sunglasses",
+    "hat": "Wide-brim hat",
+    "upf": "UPF 50+ shirt",
+    "spf50": "SPF 50+",
+    "spf30": "SPF 30",
+    "spfLight": "Light SPF",
+    "hydrate": "Water bottle",
+    "layer": "Light layer"
+  },
+  "pawSafety": {
+    "title": "Paw Safety",
+    "sub": "Is the ground too hot for dogs?",
+    "asphalt": "Asphalt temp",
+    "safe": "Safe for paws",
+    "caution": "Walk with caution",
+    "danger": "Too hot for paws!",
+    "safeMsg": "The ground is cool enough for a walk.",
+    "cautionMsg": "Stick to grass and shade where you can.",
+    "dangerMsg": "Keep dogs off asphalt — it can burn their paws in seconds."
+  },
+  "inci": {
+    "title": "Ingredient Scanner",
+    "instruction": "Take a clear photo of the Ingredients (INCI) list on the back of the bottle.",
+    "shoot": "Take photo",
+    "analyzing": "Analyzing text…",
+    "readFail": "We couldn't read the text. Ensure good lighting and a sharp photo.",
+    "retry": "Try again",
+    "scanAgain": "Scan another product",
+    "verdict_mineral": "Reef Safe & Skin Safe",
+    "verdict_chemical": "Chemical Sunscreen",
+    "verdict_toxic": "Toxic / Harmful",
+    "desc_mineral": "Mineral filters detected and no harmful chemicals found.",
+    "desc_chemical": "No harmful chemicals detected, but no mineral filters either.",
+    "desc_toxic": "Contains chemical filters linked to reef damage or hormone disruption.",
+    "disclaimer": "On-device text analysis of the label — not medical or dermatological advice.",
+    "score": "Score",
+    "buy": "Buy it",
+    "dontBuy": "Don't buy",
+    "detected": "Detected ingredients",
+    "tapHint": "Tap a card for the impact and a tip",
+    "impactLabel": "Impact",
+    "tipLabel": "Tip",
+    "highConc": "High concentration detected: this ingredient is at the top of the list. It may severely dry out or irritate your skin.",
+    "sum": {
+      "mineralBase": "Protection is based on mineral filters: {{list}}.",
+      "chemicalBase": "Protection relies on chemical UV filters: {{list}}.",
+      "mixedBase": "Contains both mineral filters ({{mineral}}) and chemical filters ({{chemical}}).",
+      "noFilters": "No UV filters were detected on the list — this may not be a sun-protection product.",
+      "soothing": "The formula also includes skin-soothing ingredients: {{list}}.",
+      "watch": "Worth watching: {{list}}.",
+      "highOnList": "{{name}} (high on the list)",
+      "clean": "No ingredients from our warning list were found."
+    },
+    "ing": {
+      "oxybenzone": {
+        "name": "Oxybenzone",
+        "impact": "Penetrates the skin barrier, disrupts hormones, and kills coral reefs.",
+        "tip": "Choose a physical sunscreen containing Zinc Oxide instead."
+      },
+      "octinoxate": {
+        "name": "Octinoxate",
+        "impact": "A hormone-disrupting UV filter, banned in several reef regions (Hawaii, Palau).",
+        "tip": "Mineral filters give similar protection without the reef damage."
+      },
+      "octocrylene": {
+        "name": "Octocrylene",
+        "impact": "Degrades into benzophenone over time and is a common cause of sun allergies.",
+        "tip": "Avoid old bottles — degradation speeds up with age and heat."
+      },
+      "homosalate": {
+        "name": "Homosalate",
+        "impact": "A suspected endocrine disruptor that builds up faster than your body clears it.",
+        "tip": "For daily use, rotate toward mineral sunscreens."
+      },
+      "avobenzone": {
+        "name": "Avobenzone",
+        "impact": "Unstable in sunlight — its protection fades quickly and breakdown products can irritate skin.",
+        "tip": "Reapply more often, or switch to stable mineral filters."
+      },
+      "paraben": {
+        "name": "Parabens",
+        "impact": "Preservatives that mimic estrogen and accumulate in body tissue.",
+        "tip": "Look for 'paraben-free' on the label — safe alternatives are common."
+      },
+      "peg": {
+        "name": "PEG compounds",
+        "impact": "Can carry contaminants and increase how deeply other chemicals penetrate your skin.",
+        "tip": "Especially avoid on damaged or already sunburned skin."
+      },
+      "alcohol": {
+        "name": "Drying alcohol (Alcohol Denat)",
+        "impact": "Causes severe skin dehydration and breaks down the skin barrier when exposed to UV.",
+        "tip": "Look for sunscreens labeled 'Alcohol-Free' or where alcohol is at the very end of the list."
+      },
+      "fragrance": {
+        "name": "Fragrance (Parfum)",
+        "impact": "The most common cause of cosmetic skin allergies — reactions get worse under UV.",
+        "tip": "Fragrance-free formulas are safer for long sun sessions."
+      },
+      "zinc": {
+        "name": "Zinc Oxide",
+        "impact": "Great to see! A physical mineral filter — thanks to it you get broad UVA/UVB protection that is reef-safe and gentle on skin.",
+        "tip": "Apply generously — mineral filters work by sitting on the skin."
+      },
+      "titanium": {
+        "name": "Titanium Dioxide",
+        "impact": "Good news — this physical filter reflects UV, so protection starts working immediately and won't irritate skin.",
+        "tip": "Pairs perfectly with Zinc Oxide for full broad-spectrum cover."
+      },
+      "aloe": {
+        "name": "Aloe Vera",
+        "impact": "A welcome addition — thanks to aloe the cream soothes, cools and hydrates sun-exposed skin.",
+        "tip": "Keep pure aloe gel for your after-sun routine too."
+      },
+      "panthenol": {
+        "name": "Panthenol (Pro-Vitamin B5)",
+        "impact": "Great addition — thanks to pro-vitamin B5 the skin barrier repairs faster and redness calms down after the sun.",
+        "tip": "Ideal in a sunscreen for sensitive skin."
+      },
+      "tocopherol": {
+        "name": "Vitamin E (Tocopherol)",
+        "impact": "A valuable extra — vitamin E neutralises the free radicals UV creates, slowing photo-aging.",
+        "tip": "Boosts your sunscreen's anti-aging protection."
+      },
+      "waterbase": {
+        "name": "Water base (Aqua)",
+        "impact": "Water is the main base. This makes the cream lightweight, but it washes off easily.",
+        "tip": "Ensure it says 'Water-Resistant' if you plan to swim."
+      }
+    }
+  },
+  "tanFilter": {
+    "title": "AI Tan Filter",
+    "sub": "Preview your golden glow",
+    "intensity": "Tan intensity",
+    "flip": "Flip camera",
+    "share": "Share selfie"
+  },
+  "summary": {
+    "title": "Session Summary",
+    "share": "Share summary",
+    "shared": "Summary shared!",
+    "minutes": "Minutes",
+    "sed": "Sun dose"
+  },
+  "family": {
+    "title": "Family Protection",
+    "sub": "Protect the whole family at once",
+    "add": "Add family member",
+    "name": "Name",
+    "namePlaceholder": "e.g. Zosia",
+    "skinType": "Skin type",
+    "empty": "No family members yet. Add one to co-track their sun in a session.",
+    "coTrack": "Co-track in session",
+    "remove": "Remove",
+    "voiceChild": "Time to take the kids out of the sun."
+  },
+  "connections": {
+    "title": "Connections",
+    "watch": "Apple Watch",
+    "watchSub": "Mirror the live timer to your wrist",
+    "connected": "Connected",
+    "disconnected": "Not connected",
+    "live": "Live Activities",
+    "liveSub": "Show the timer on your Lock Screen & Dynamic Island",
+    "health": "Apple Health / Google Fit",
+    "healthSub": "Export vitamin D & heat load after each session",
+    "healthExported": "Exported Vitamin D (IU) & Heat Load to Apple Health"
+  },
+  "safeTime": {
+    "title": "Safe sun time",
+    "min": "~{{min}} min",
+    "forSkin": "Skin type {{type}} · UV {{uv}}",
+    "noSun": "No burn risk now",
+    "noSkin": "Scan your skin type first"
+  }
+}

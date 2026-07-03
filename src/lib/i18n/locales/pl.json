@@ -1,0 +1,497 @@
+{
+  "common": {
+    "continue": "Dalej",
+    "back": "Wstecz",
+    "cancel": "Anuluj",
+    "save": "Zapisz",
+    "done": "Gotowe",
+    "skip": "Pomiń",
+    "delete": "Usuń",
+    "notConfigured": "Backend nie jest jeszcze skonfigurowany"
+  },
+  "auth": {
+    "welcomeTitle": "Opalaj się\nmądrzej.",
+    "welcomeSubtitle": "Twój osobisty naukowiec od słońca — bezpieczna, piękna opalenizna.",
+    "getStarted": "Zaczynamy",
+    "signIn": "Zaloguj się",
+    "signUp": "Załóż konto",
+    "email": "E-mail",
+    "password": "Hasło",
+    "continueWithApple": "Kontynuuj z Apple",
+    "continueWithGoogle": "Kontynuuj z Google",
+    "orEmail": "lub użyj e-maila",
+    "haveAccount": "Masz już konto?",
+    "noAccount": "Nie masz konta?",
+    "forgotPassword": "Zapomniałeś hasła?",
+    "signOut": "Wyloguj się"
+  },
+  "onboarding": {
+    "skinTitle": "Jaki masz typ skóry?",
+    "skinSubtitle": "Używamy skali Fitzpatricka, by spersonalizować bezpieczny czas opalania.",
+    "weightTitle": "Twoja waga",
+    "weightSubtitle": "Pomaga oszacować nawodnienie i cele witaminy D.",
+    "readyTitle": "Wszystko gotowe ☀️",
+    "readySubtitle": "Zbudujmy Twoją najbezpieczniejszą opaleniznę."
+  },
+  "tabs": {
+    "home": "Start",
+    "logbook": "Dziennik",
+    "calendar": "Kalendarz",
+    "profile": "Profil"
+  },
+  "dashboard": {
+    "greetingMorning": "Dzień dobry",
+    "greetingAfternoon": "Dobre popołudnie",
+    "greetingEvening": "Dobry wieczór",
+    "startSession": "Rozpocznij sesję",
+    "quickLinks": "Skróty"
+  },
+  "logbook": {
+    "title": "Dziennik",
+    "empty": "Brak sesji. Twoja historia opalania pojawi się tutaj.",
+    "minutes": "{{count}} min",
+    "sed": "{{value}} SED"
+  },
+  "calendar": {
+    "title": "Kalendarz",
+    "exposureDays": "Dni ekspozycji"
+  },
+  "settings": {
+    "title": "Profil",
+    "appearance": "Wygląd",
+    "theme": "Motyw",
+    "units": "Jednostki i język",
+    "subscription": "Helios Plus",
+    "privacy": "Prywatność i dane",
+    "support": "Pomoc i opinie",
+    "about": "O aplikacji",
+    "haptics": "Wibracje (haptyka)",
+    "notifications": "Powiadomienia",
+    "voice": "Komunikaty głosowe",
+    "timeFormat": "Format czasu",
+    "temperature": "Temperatura",
+    "length": "Długość",
+    "language": "Język"
+  },
+  "paywall": {
+    "title": "Helios Plus",
+    "subtitle": "Odblokuj pełny zestaw narzędzi sun-science.",
+    "monthly": "Miesięcznie",
+    "yearly": "Rocznie",
+    "subscribe": "Rozpocznij darmowy okres",
+    "restore": "Przywróć zakupy"
+  },
+  "privacy": {
+    "title": "Prywatność i dane",
+    "export": "Eksportuj moje dane",
+    "exportDesc": "Pobierz wszystko, co Helios o Tobie przechowuje.",
+    "deleteAccount": "Usuń konto",
+    "deleteDesc": "Trwale usuń konto i wszystkie dane.",
+    "deleteConfirm": "Tego nie można cofnąć. Usunąć konto i wszystkie dane?"
+  },
+  "support": {
+    "title": "Pomoc i opinie",
+    "message": "Twoja wiadomość",
+    "send": "Wyślij opinię",
+    "faq": "Najczęstsze pytania",
+    "sent": "Dzięki! Otrzymaliśmy Twoją wiadomość."
+  },
+  "session": {
+    "setupTitle": "Nowa sesja",
+    "duration": "Czas trwania",
+    "spf": "Filtr SPF",
+    "spfNone": "Brak",
+    "flips": "Przypomnienia o obrocie",
+    "noFlips": "Bez obrotów",
+    "sides2": "2 strony",
+    "sides4": "4 obroty",
+    "customMin": "Własny czas (min)",
+    "wholeBody": "Całe ciało",
+    "suggested": "Sugerowany dla Twojej skóry: {{min}} min",
+    "start": "Zacznij opalanie",
+    "join": "Dołącz do znajomego (skanuj QR)",
+    "offlineReady": "Działa offline",
+    "front": "Przód",
+    "back": "Tył",
+    "side": "Strona {{n}}",
+    "remaining": "pozostało",
+    "nextFlip": "Obrót za {{time}}",
+    "pause": "Pauza",
+    "resume": "Wznów",
+    "paused": "Wstrzymano",
+    "flipNow": "Obróć się",
+    "washOff": "Starłem SPF",
+    "reapply": "Nałóż SPF",
+    "reapplyNeeded": "Nałóż filtr ponownie",
+    "sounds": "Dźwięki",
+    "share": "Synchronizuj",
+    "beachOn": "Tryb plażowy",
+    "beachOff": "Wyjdź z trybu plażowego",
+    "voiceOn": "Głos wł.",
+    "voiceOff": "Głos wył.",
+    "end": "Zakończ sesję",
+    "endConfirm": "Zakończyć sesję i zapisać ją w dzienniku?",
+    "saved": "Sesja zapisana w dzienniku",
+    "protection": "Ochrona",
+    "protected": "Chroniony",
+    "unprotected": "Nałóż SPF",
+    "voiceFlip": "Czas się obrócić",
+    "voiceHalfway": "Jesteś w połowie czasu",
+    "voiceReapply": "Nałóż filtr przeciwsłoneczny ponownie",
+    "voiceComplete": "Sesja zakończona. Udanej opalenizny!"
+  },
+  "soundscapes": {
+    "title": "Dźwięki i oddech",
+    "subtitle": "Zrelaksuj się podczas opalania.",
+    "off": "Wył.",
+    "ocean": "Fale oceanu",
+    "lofi": "Lo-fi plaża",
+    "forest": "Leśny wiatr",
+    "note": "Odtwarzane online. Dodaj pliki lokalne dla pełnego offline."
+  },
+  "groupSync": {
+    "title": "Synchronizacja grupowa",
+    "subtitle": "Wszyscy obracają się w tym samym momencie.",
+    "showQR": "Pokaż mój kod QR",
+    "scan": "Zeskanuj kod znajomego",
+    "scanning": "Wyceluj w kod QR znajomego",
+    "joined": "Zsynchronizowano! Timer wyrównany.",
+    "permission": "Dostęp do kamery jest potrzebny do skanowania.",
+    "grant": "Zezwól na kamerę"
+  },
+  "sun": {
+    "uvIndex": "Indeks UV",
+    "uvLabel": "UV",
+    "now": "Teraz",
+    "tapForecast": "Dotknij, by zobaczyć krzywą dnia i prognozę 7 dni",
+    "today": "Dzisiejsze UV",
+    "forecast7": "Prognoza 7 dni",
+    "uvLow": "Niskie",
+    "uvModerate": "Umiarkowane",
+    "uvHigh": "Wysokie",
+    "uvVeryHigh": "Bardzo wysokie",
+    "uvExtreme": "Ekstremalne",
+    "environment": "Otoczenie",
+    "envDirect": "Pełne słońce",
+    "envTree": "Pod drzewem",
+    "envGlass": "Za szybą",
+    "envDirectShort": "Słońce",
+    "envTreeShort": "Drzewo",
+    "envGlassShort": "Szyba",
+    "noteDirect": "Pełna ekspozycja na UV. Pilnuj czasu i nakładaj SPF.",
+    "noteTree": "Ażurowy cień tnie mniej więcej połowę UV — ale rozproszone promienie i tak Cię dosięgają.",
+    "noteGlass": "Szkło blokuje UVB (brak witaminy D i mniejsze pieczenie), ale przepuszcza UVA — nadal starzenie i uszkodzenia skóry.",
+    "effectiveUV": "Efektywne UV",
+    "windTitle": "Ostrzeżenie: zdradliwe słońce",
+    "windDesc": "Silne UV ({{uv}}), ale chłodne powietrze i wiatr maskują pieczenie. Możesz się spiec nie czując gorąca — zakryj się lub nałóż SPF.",
+    "windLearn": "Dlaczego to widzę?",
+    "solarNoon": "Południe słoneczne",
+    "peakUV": "Szczyt UV — słońce najwyżej",
+    "peakInfo": "Najwyższe UV dziś: {{uv}}",
+    "peakUvRow": "Szczyt UV dziś",
+    "peakExplain": "Południe słoneczne to moment, gdy słońce jest najwyżej, a indeks UV osiąga szczyt — najsilniejsze słońce i najlepsze okno na witaminę D.",
+    "untilNoon": "za {{time}}",
+    "noonPassed": "Już minęło dziś",
+    "sunrise": "Wschód",
+    "sunset": "Zachód",
+    "uvWindow": "Najlepsze okno na witaminę D",
+    "bestDays": "Najlepsze dni na plażę",
+    "bestDaysSub": "Twoje optymalne słońce w tym tygodniu",
+    "optimal": "Optymalny",
+    "temp": "Temp.",
+    "clouds": "Chmury",
+    "wind": "Wiatr",
+    "shadeTitle": "Skaner cienia",
+    "shadeSub": "Sprawdź, czy parasol naprawdę blokuje UV",
+    "scan": "Skanuj cień",
+    "scanning": "Analiza gęstości tkaniny…",
+    "shadeDensity": "Gęstość cienia",
+    "shadeSafe": "Dobra osłona — większość UV zablokowana.",
+    "shadeUnsafe": "UV przenika przez tę tkaninę. Nałóż SPF.",
+    "rescan": "Skanuj ponownie",
+    "alignTitle": "Ustawienie do słońca",
+    "alignSub": "Zero cieni na ciele — ustaw ręcznik do słońca",
+    "aligned": "Idealnie ustawione!",
+    "turnToSun": "Obracaj, aż znacznik słońca będzie na górze",
+    "sunBearing": "Kierunek słońca",
+    "perpendicular": "Połóż się prostopadle do tej linii",
+    "calibrate": "Zatocz telefonem ósemkę, by skalibrować"
+  },
+  "health": {
+    "section": "Zdrowie i skóra",
+    "skinScan": "Skan typu skóry AI",
+    "skinScanSub": "Zeskanuj skórę, by spersonalizować timery",
+    "meds": "Fotouczulacze",
+    "medsSub": "Leki i kosmetyki, przez które szybciej się spalisz",
+    "bodyMap": "Mapa ciała",
+    "bodyMapSub": "Śledź dawkę słońca na częściach ciała",
+    "moles": "Śledzenie pieprzyków",
+    "molesSub": "Archiwizuj i porównuj pieprzyki w czasie",
+
+    "scanTitle": "Analiza skóry AI",
+    "scanInstruction": "Znajdź naturalne światło dzienne i wypełnij kadr wewnętrzną stroną przedramienia.",
+    "scanning": "Analiza melaniny i odcienia…",
+    "scanResult": "Twój typ skóry",
+    "scanAgain": "Skanuj ponownie",
+    "useResult": "Użyj tego wyniku",
+    "grantCamera": "Zezwól na kamerę",
+    "scanStart": "Rozpocznij skan",
+    "scanDisclaimer": "Szacunek do personalizacji timerów — nie ocena medyczna.",
+
+    "safeExposure": "Bezpieczna ekspozycja",
+    "safeTime": "Bezpieczny czas",
+    "burnRisk": "Limit oparzenia osiągnięty — zakryj się!",
+    "spfLayer": "Warstwa SPF",
+    "freshSkinBtn": "Zdjąłem koszulkę",
+    "freshSkin": "Świeża skóra",
+    "freshSkinWarn": "Świeżo odkryta skóra spala się szybciej niż reszta ciała.",
+    "freshSafe": "Bezpieczny czas świeżej skóry",
+
+    "vitaminD": "Witamina D",
+    "vitaminDSub": "Oszacowana z tej sesji",
+    "iu": "IU",
+    "exposed": "Odsłonięte ciało",
+    "vitaminDNote": "Zgrubny szacunek z czasu, UV, wagi i odsłoniętej skóry. Synteza witaminy D się nasyca — więcej czasu nie znaczy więcej D.",
+
+    "medsTitle": "Fotouczulacze",
+    "medsWarn": "Aktywne — Twój bezpieczny czas zmniejszony o połowę.",
+    "medsNote": "Sprawiają, że skóra jest znacznie bardziej wrażliwa na UV. Gdy któreś jest włączone, Helios połowi Twój limit bezpiecznej ekspozycji.",
+    "medRetinol": "Retinol / Retinoidy",
+    "medAntibiotics": "Antybiotyki",
+    "medAcids": "Kwasy AHA / BHA",
+    "medNsaid": "Ibuprofen / NLPZ",
+    "medStJohns": "Dziurawiec",
+
+    "bodyMapTitle": "Mapa ciała",
+    "tapExpose": "Dotknij części, które dziś odsłaniasz",
+    "applySun": "Zapisz dzisiejsze słońce na zaznaczonych",
+    "sunLoad": "Dawka słońca",
+    "legendLow": "Bezpiecznie",
+    "legendHigh": "Przesada",
+    "partHead": "Głowa",
+    "partTorso": "Tułów",
+    "partArms": "Ramiona",
+    "partLegs": "Nogi",
+
+    "molesTitle": "Śledzenie pieprzyków",
+    "addMole": "Dodaj pieprzyk",
+    "moleLabel": "Lokalizacja",
+    "moleLabelPlaceholder": "np. Lewe ramię",
+    "take": "Zrób zdjęcie",
+    "retake": "Ponów",
+    "save": "Zapisz",
+    "timeline": "Oś czasu zdjęć",
+    "noMoles": "Brak pieprzyków. Dodaj pierwszy, by zacząć śledzenie.",
+    "addPhoto": "Dodaj zdjęcie",
+    "photos": "{{count}} zdjęć",
+    "moleDisclaimer": "Helios nie jest narzędziem diagnostycznym. Jeśli pieprzyk zmienia rozmiar, kolor lub kształt — idź do dermatologa.",
+
+    "afterSunTitle": "Czas utrwalić opaleniznę! ☀️",
+    "afterSunBody": "Weź chłodny prysznic i nałóż aloes, by ukoić i utrwalić opaleniznę.",
+
+    "voiceBurn": "Osiągnąłeś bezpieczny limit słońca. Zakryj się teraz.",
+    "voiceFreshSkin": "Odsłonięto świeżą skórę. Spali się szybciej.",
+    "voiceFreshBurn": "Twoja świeża skóra osiągnęła limit."
+  },
+  "tools": {
+    "section": "Narzędzia i dodatki"
+  },
+  "baseTan": {
+    "title": "Kreator bazy opalenizny",
+    "sub": "Zbuduj melaninę bezpiecznie przed wyjazdem",
+    "flightDate": "Data lotu",
+    "pickDate": "Wybierz datę lotu",
+    "generate": "Zbuduj mój plan",
+    "plan": "Twój plan przed wakacjami",
+    "day": "Dzień {{n}}",
+    "min": "{{count}} min",
+    "noPlan": "Wybierz przyszłą datę, by wygenerować stopniowy plan ekspozycji.",
+    "today": "Dziś"
+  },
+  "hydration": {
+    "title": "Nawodnienie",
+    "sub": "Wyprzedź upał",
+    "target": "Cel dzienny",
+    "drank": "Wypiłem szklankę",
+    "ofTarget": "{{ml}} / {{target}} ml"
+  },
+  "clothing": {
+    "title": "W co się ubrać",
+    "sub": "Zanim wyjdziesz z pokoju",
+    "sunglasses": "Okulary słoneczne",
+    "hat": "Kapelusz z rondem",
+    "upf": "Koszulka UPF 50+",
+    "spf50": "SPF 50+",
+    "spf30": "SPF 30",
+    "spfLight": "Lekki SPF",
+    "hydrate": "Butelka wody",
+    "layer": "Lekka warstwa"
+  },
+  "pawSafety": {
+    "title": "Ochrona łap",
+    "sub": "Czy podłoże jest za gorące dla psów?",
+    "asphalt": "Temp. asfaltu",
+    "safe": "Bezpiecznie dla łap",
+    "caution": "Spacer z ostrożnością",
+    "danger": "Za gorąco dla łap!",
+    "safeMsg": "Podłoże jest wystarczająco chłodne na spacer.",
+    "cautionMsg": "Trzymaj się trawy i cienia, gdzie się da.",
+    "dangerMsg": "Trzymaj psy z dala od asfaltu — może poparzyć łapy w kilka sekund."
+  },
+  "inci": {
+    "title": "Skaner składników",
+    "instruction": "Zrób wyraźne zdjęcie listy składników (INCI) z tyłu butelki.",
+    "shoot": "Zrób zdjęcie",
+    "analyzing": "Analizuję tekst…",
+    "readFail": "Nie udało się odczytać tekstu. Zadbaj o dobre światło i ostre zdjęcie.",
+    "retry": "Spróbuj ponownie",
+    "scanAgain": "Skanuj kolejny produkt",
+    "verdict_mineral": "Bezpieczny dla raf i skóry",
+    "verdict_chemical": "Filtr chemiczny",
+    "verdict_toxic": "Toksyczny / szkodliwy",
+    "desc_mineral": "Wykryto filtry mineralne i żadnych szkodliwych chemikaliów.",
+    "desc_chemical": "Brak szkodliwych chemikaliów, ale też brak filtrów mineralnych.",
+    "desc_toxic": "Zawiera filtry chemiczne powiązane z niszczeniem raf lub zaburzaniem hormonów.",
+    "disclaimer": "Analiza tekstu etykiety na urządzeniu — to nie porada medyczna ani dermatologiczna.",
+    "score": "Wynik",
+    "buy": "Kupuj",
+    "dontBuy": "Nie kupuj",
+    "detected": "Wykryte składniki",
+    "tapHint": "Dotknij karty, by zobaczyć działanie i wskazówkę",
+    "impactLabel": "Działanie",
+    "tipLabel": "Wskazówka",
+    "highConc": "Wykryto wysokie stężenie: ten składnik jest na początku listy. Może mocno wysuszać lub podrażniać skórę.",
+    "sum": {
+      "mineralBase": "Ochrona opiera się na filtrach mineralnych: {{list}}.",
+      "chemicalBase": "Ochronę zapewniają filtry chemiczne: {{list}}.",
+      "mixedBase": "Zawiera zarówno filtry mineralne ({{mineral}}), jak i chemiczne ({{chemical}}).",
+      "noFilters": "Nie wykryto żadnych filtrów UV na liście — to może nie być produkt przeciwsłoneczny.",
+      "soothing": "Formuła zawiera też składniki łagodzące dla skóry: {{list}}.",
+      "watch": "Warto zwrócić uwagę na: {{list}}.",
+      "highOnList": "{{name}} (wysoko na liście)",
+      "clean": "Nie znaleziono składników z naszej listy ostrzeżeń."
+    },
+    "ing": {
+      "oxybenzone": {
+        "name": "Oksybenzon",
+        "impact": "Przenika przez barierę skórną, zaburza hormony i zabija rafy koralowe.",
+        "tip": "Wybierz filtr fizyczny z tlenkiem cynku (Zinc Oxide)."
+      },
+      "octinoxate": {
+        "name": "Oktinoksat",
+        "impact": "Filtr UV zaburzający hormony, zakazany w regionach raf (Hawaje, Palau).",
+        "tip": "Filtry mineralne dają podobną ochronę bez niszczenia raf."
+      },
+      "octocrylene": {
+        "name": "Oktokrylen",
+        "impact": "Z czasem rozpada się do benzofenonu i często wywołuje alergie słoneczne.",
+        "tip": "Unikaj starych butelek — rozpad przyspiesza z wiekiem i w cieple."
+      },
+      "homosalate": {
+        "name": "Homosalat",
+        "impact": "Podejrzewany o zaburzanie hormonów; kumuluje się szybciej, niż organizm go usuwa.",
+        "tip": "Na co dzień wybieraj raczej filtry mineralne."
+      },
+      "avobenzone": {
+        "name": "Awobenzon",
+        "impact": "Niestabilny na słońcu — ochrona szybko słabnie, a produkty rozpadu mogą podrażniać skórę.",
+        "tip": "Nakładaj częściej albo przejdź na stabilne filtry mineralne."
+      },
+      "paraben": {
+        "name": "Parabeny",
+        "impact": "Konserwanty naśladujące estrogen, kumulują się w tkankach.",
+        "tip": "Szukaj napisu „paraben-free” — bezpieczne zamienniki są powszechne."
+      },
+      "peg": {
+        "name": "Związki PEG",
+        "impact": "Mogą zawierać zanieczyszczenia i zwiększają wnikanie innych chemikaliów w skórę.",
+        "tip": "Szczególnie unikaj na uszkodzonej lub już spalonej skórze."
+      },
+      "alcohol": {
+        "name": "Alkohol wysuszający (Alcohol Denat)",
+        "impact": "Silnie odwadnia skórę i niszczy barierę skórną pod wpływem UV.",
+        "tip": "Szukaj filtrów z napisem „Alcohol-Free” albo takich, gdzie alkohol jest na samym końcu listy."
+      },
+      "fragrance": {
+        "name": "Kompozycja zapachowa (Parfum)",
+        "impact": "Najczęstsza przyczyna alergii kosmetycznych — reakcje nasilają się na słońcu.",
+        "tip": "Formuły bezzapachowe są bezpieczniejsze na długie sesje na słońcu."
+      },
+      "zinc": {
+        "name": "Tlenek cynku",
+        "impact": "Świetnie, że tu jest! To filtr fizyczny — dzięki niemu masz szeroką ochronę UVA/UVB, bezpieczną dla raf i łagodną dla skóry.",
+        "tip": "Nakładaj hojnie — filtry mineralne działają, leżąc na skórze."
+      },
+      "titanium": {
+        "name": "Dwutlenek tytanu",
+        "impact": "Dobra wiadomość — ten filtr fizyczny odbija UV, więc ochrona działa od razu i nie podrażnia skóry.",
+        "tip": "Idealnie łączy się z tlenkiem cynku dla pełnego spektrum ochrony."
+      },
+      "aloe": {
+        "name": "Aloes",
+        "impact": "Miły dodatek — dzięki aloesowi krem koi, chłodzi i nawilża skórę po słońcu.",
+        "tip": "Trzymaj też czysty żel aloesowy na wieczór po opalaniu."
+      },
+      "panthenol": {
+        "name": "Pantenol (Prowitamina B5)",
+        "impact": "Świetny dodatek — dzięki prowitaminie B5 bariera skórna szybciej się odbudowuje, a zaczerwienienie znika.",
+        "tip": "Idealny w filtrze dla skóry wrażliwej."
+      },
+      "tocopherol": {
+        "name": "Witamina E (Tokoferol)",
+        "impact": "Cenny dodatek — witamina E neutralizuje wolne rodniki tworzone przez UV i spowalnia fotostarzenie.",
+        "tip": "Wzmacnia ochronę przeciwstarzeniową Twojego filtra."
+      },
+      "waterbase": {
+        "name": "Baza wodna (Aqua)",
+        "impact": "Woda jest główną bazą. Krem jest przez to lekki, ale łatwo się zmywa.",
+        "tip": "Upewnij się, że ma oznaczenie „Water-Resistant”, jeśli planujesz pływać."
+      }
+    }
+  },
+  "tanFilter": {
+    "title": "Filtr opalenizny AI",
+    "sub": "Podejrzyj swój złoty blask",
+    "intensity": "Intensywność opalenizny",
+    "flip": "Przełącz kamerę",
+    "share": "Udostępnij selfie"
+  },
+  "summary": {
+    "title": "Podsumowanie sesji",
+    "share": "Udostępnij podsumowanie",
+    "shared": "Podsumowanie udostępnione!",
+    "minutes": "Minuty",
+    "sed": "Dawka słońca"
+  },
+  "family": {
+    "title": "Ochrona rodziny",
+    "sub": "Chroń całą rodzinę naraz",
+    "add": "Dodaj członka rodziny",
+    "name": "Imię",
+    "namePlaceholder": "np. Zosia",
+    "skinType": "Typ skóry",
+    "empty": "Brak członków rodziny. Dodaj kogoś, by współśledzić słońce w sesji.",
+    "coTrack": "Współśledź w sesji",
+    "remove": "Usuń",
+    "voiceChild": "Czas zabrać dzieci ze słońca."
+  },
+  "connections": {
+    "title": "Połączenia",
+    "watch": "Apple Watch",
+    "watchSub": "Wyświetl timer na nadgarstku",
+    "connected": "Połączono",
+    "disconnected": "Nie połączono",
+    "live": "Live Activities",
+    "liveSub": "Pokaż timer na ekranie blokady i Dynamic Island",
+    "health": "Apple Health / Google Fit",
+    "healthSub": "Eksportuj witaminę D i obciążenie cieplne po sesji",
+    "healthExported": "Wyeksportowano witaminę D (IU) i obciążenie cieplne do Apple Health"
+  },
+  "safeTime": {
+    "title": "Bezpieczny czas na słońcu",
+    "min": "~{{min}} min",
+    "forSkin": "Typ skóry {{type}} · UV {{uv}}",
+    "noSun": "Teraz nie grozi oparzenie",
+    "noSkin": "Najpierw zeskanuj typ skóry"
+  }
+}
